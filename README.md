@@ -20,3 +20,5 @@ The Students Management System is designed to manage student information digital
 - Name: Sanika Shivthare
 - Course: MCA
 - Project: Students Management System
+
+New branch created for student details.
